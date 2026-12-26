@@ -16,6 +16,8 @@ A 24-tool MCP server for Claude Code that catches ambiguous instructions before 
 
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-preflight-dev-preflight-df1ceece/badge.svg)](https://www.tensorblock.co/mcp/servers/github-preflight-dev-preflight-df1ceece)
+
 ---
 
 ## What's New in v3.2.0
